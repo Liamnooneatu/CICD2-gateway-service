@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+httpx
+pybreaker
+pydantic-settings
